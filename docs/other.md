@@ -14,7 +14,3 @@ nav_order: 4
   <span class="paper-tag graphs">Graph Theory</span> <span class="paper-tag randomized">Random Walks</span> <span class="paper-tag theory">Survey Paper</span>
 </div>
 </div>
-
-## Invited Talk Slides
-
-- **Expander Graphs and Reliable Computation**. Invited talk at Topology and Computers 2026 (TC2026), December 5, 2026. [Slides](https://nobutakashimizu.github.io/TC2026/) · [Program](https://sites.google.com/view/topolcomp2026/program)
