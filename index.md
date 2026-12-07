@@ -13,5 +13,6 @@ This publication list includes peer-reviewed journal articles, conference procee
 - [**Conference Proceedings (Peer-Reviewed)**]({{ site.baseurl }}/docs/conference)
 - [**Other Publications**]({{ site.baseurl }}/docs/other)
 - [**Preprints**]({{ site.baseurl }}/docs/preprints/)
+- [**Talks**]({{ site.baseurl }}/docs/talks/)
 
 See [google scholar](https://scholar.google.com/citations?user=FB2nx_oAAAAJ) for the latest information.

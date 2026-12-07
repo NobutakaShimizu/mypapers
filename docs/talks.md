@@ -1,0 +1,294 @@
+---
+title: Talks
+nav_order: 6
+---
+
+# Talks
+
+Conference presentations, invited talks, and seminars.
+
+## 2026
+
+<div class="papers-list">
+
+<div class="paper" markdown="1">**Expander Graphs and Reliable Computation**<br>
+  *Topology and Computers 2026 (TC2026)*<br>
+  Institute of Science Tokyo, Ookayama · December 5, 2026 · Invited talk<br>
+  [Event](https://sites.google.com/view/topolcomp2026/program) | [Slides](https://nobutakashimizu.github.io/TC2026/)
+</div>
+
+<div class="paper" markdown="1">**行列積アルゴリズムの誤り訂正**<br>
+  *最適化，計算機科学，代数幾何 2026*<br>
+  電気通信大学 · September 2026 · Invited talk<br>
+  [Event](https://sites.google.com/view/oca2026/) | [Slides (in Japanese)](https://nobutakashimizu.github.io/dentsu_2026/)
+</div>
+
+<div class="paper" markdown="1">**非ブール関数に対する困難性の増幅**<br>
+  *情報科学技術フォーラム (FIT)*<br>
+  北九州 · September 2026<br>
+  [Event](https://www.gakkai-web.net/fit/program_web/data/html/event/TCS2-3.html)
+</div>
+
+<div class="paper" markdown="1">**Hardness Amplification Beyond Boolean Functions**<br>
+  *夏のLAシンポジウム*<br>
+  水戸 · July 2026<br>
+  [Event](https://la-symposium.github.io/2026/summer.html) | [Slides (in Japanese)](https://nobutakashimizu.github.io/LA26s/1?time=20)
+</div>
+
+<div class="paper" markdown="1">**Symposium on Principles of Distributed Computing (PODC)**<br>
+  Egham, England · July 2026
+</div>
+
+<div class="paper" markdown="1">**Optimal Random Self-Reductions for All Linear Problems**<br>
+  *Symposium on Theory of Computing (STOC)*<br>
+  Salt Lake City, USA · June 2026<br>
+  [Slides](https://nobutakashimizu.github.io/STOC26_linear/1)
+</div>
+
+<div class="paper" markdown="1">**Hardness Amplification Beyond Boolean Functions**<br>
+  *Symposium on Theory of Computing (STOC)*<br>
+  Salt Lake City, USA · June 2026<br>
+  [Slides](https://nobutakashimizu.github.io/STOC26_Fp/1)
+</div>
+</div>
+
+## 2025
+
+<div class="papers-list">
+
+<div class="paper" markdown="1">**An Optimal Error-Correcting Reduction for Matrix Multiplication**<br>
+  *International Colloquium on Automata, Languages, and Programming (ICALP)*<br>
+  Aarhus, Denmark · July 2025<br>
+  [Event](https://conferences.au.dk/icalp2025/) | [Slides](https://nobutakashimizu.github.io/icalp25_slide/1)
+</div>
+
+<div class="paper" markdown="1">**Error-Correction of Matrix Multiplication Algorithms**<br>
+  *Symposium on Theory of Computing (STOC)*<br>
+  Prague, Czechia · June 2025<br>
+  [Slides](https://nobutakashimizu.github.io/stoc25_slide/1)
+</div>
+
+<div class="paper" markdown="1">**マトロイドのエクスパンダー性**<br>
+  *北海道大学マトロイドセミナー*<br>
+  北海道大学 · March 2025 · Invited talk<br>
+  [Event](https://sites.google.com/view/matroid-seminar/) | [Slides (in Japanese)](https://nobutakashimizu.github.io/matroid_seminar/1)
+</div>
+
+<div class="paper" markdown="1">**Symposium on Discrete Algorithms (SODA)**<br>
+  New Orleans, USA · January 2025<br>
+  [Event](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=82976)
+</div>
+</div>
+
+## 2024
+
+<div class="papers-list">
+
+<div class="paper" markdown="1">**埋め込みクリーク予想とその等価性**<br>
+  *情報・計算・暗号の融合による新しい数理基盤の創出*<br>
+  博多 · September 2024 · Invited talk<br>
+  [Event](https://joint.imi.kyushu-u.ac.jp/post-14912/)
+</div>
+
+<div class="paper" markdown="1">**Complexity Network**<br>
+  Online · June 2024 · Invited talk<br>
+  [Event](https://sites.google.com/view/complexitynetwork/home)
+</div>
+
+<div class="paper" markdown="1">**Symposium on Theory of Computing (STOC)**<br>
+  Vancouver, Canada · June 2024<br>
+  [Event](https://acm-stoc.org/stoc2024/)
+</div>
+
+<div class="paper" markdown="1">**Conceptual Challenges in AI: from ML to Average-Case Computation and Cryptography**<br>
+  Milan, Italy · May 2024 · Invited talk<br>
+  [Event](https://rosenalon.github.io/cifra/workshop/)
+</div>
+
+<div class="paper" markdown="1">**マルチンゲール集中不等式に基づく合意モデルの解析**<br>
+  *冬のLAシンポジウム*<br>
+  京都 · February 2024 · LA/EATCS-Japan発表論文賞<br>
+  [Event](https://la-symposium.github.io/2023/winter.html)
+</div>
+</div>
+
+## 2023
+
+<div class="papers-list">
+
+<div class="paper" markdown="1">**理論計算機科学における高次元エクスパンダーとその応用**<br>
+  *エクスパンダーグラフの新しい構成手法の確立とその応用2*<br>
+  九州大学 · September 2023<br>
+  [Event](https://joint.imi.kyushu-u.ac.jp/post-9243/)
+</div>
+
+<div class="paper" markdown="1">**エクスパンダー性と符号の局所検査性**<br>
+  *夏のLAシンポジウム*<br>
+  函館 · July 2023<br>
+  [Event](https://la-symposium.github.io/2023/summer.html)
+</div>
+
+<div class="paper" markdown="1">**Online Complexity Seminar**<br>
+  Online · June 2023 · Invited talk<br>
+  [Event](https://www.dcs.warwick.ac.uk/~igorcarb/complexity-meetings.html)
+</div>
+
+<div class="paper" markdown="1">**Symposium on Theory of Computing (STOC)**<br>
+  Orlando, USA · June 2023<br>
+  [Event](http://acm-stoc.org/stoc2023/)
+</div>
+
+<div class="paper" markdown="1">**左右ケイリー複体に基づく局所検査符号**<br>
+  *第19回組合せ論若手研究集会*<br>
+  東京 · February 2023 · Invited talk<br>
+  [Event](http://www.comb.math.keio.ac.jp/wakate23/) | [Slides (in Japanese)](https://drive.google.com/file/d/1hvGdr5t408bSqmf7KnspNJVAqq6wR8Yj/view?usp=sharing)
+</div>
+
+<div class="paper" markdown="1">**困難性の自己増幅**<br>
+  *冬のLAシンポジウム*<br>
+  京都 · January 2023 · LA/EATCS-Japan発表論文賞<br>
+  [Event](https://la-symposium2022.github.io/winter.html)
+</div>
+</div>
+
+## 2022
+
+<div class="papers-list">
+
+<div class="paper" markdown="1">**Symposium on Foundations of Computer Science (FOCS)**<br>
+  Denver, USA · October 2022<br>
+  [Event](https://focs2022.eecs.berkeley.edu/)
+</div>
+
+<div class="paper" markdown="1">**エクスパンダーグラフの新しい構成手法の確立とその応用**<br>
+  九州大学・オンライン（ハイブリッド） · August 2022 · Invited talk<br>
+  [Event](https://joint.imi.kyushu-u.ac.jp/post-4988/)
+</div>
+</div>
+
+## 2021
+
+<div class="papers-list">
+
+<div class="paper" markdown="1">**Symposium on Discrete Algorithms (SODA)**<br>
+  Online · January 2021 · Two talks<br>
+  [Event](https://www.siam.org/conferences/cm/conference/soda21)
+</div>
+</div>
+
+## 2020
+
+<div class="papers-list">
+
+<div class="paper" markdown="1">**エキスパンダーグラフ上の合意モデル**<br>
+  *最適化とその応用 (OPTA) 第12回研究部会*<br>
+  オンライン · August 2020 · Invited talk<br>
+  [Event](https://www.ism.ac.jp/~mirai/opta/seminar12.html)
+</div>
+
+<div class="paper" markdown="1">**Quasi-majority Functional Voting on Expander Graphs**<br>
+  *International Colloquium on Automata, Languages, and Programming (ICALP)*<br>
+  Online · July 2020<br>
+  [Event](https://lics2020.saarland-informatics-campus.de/indexd81e.html?page_id=955)
+</div>
+
+<div class="paper" markdown="1">**SETHの下での完全二部グラフ数え上げの平均計算量**<br>
+  *冬のLAシンポジウム*<br>
+  京都大学 · February 2020<br>
+  [Event](https://la2019.trs.css.i.nagoya-u.ac.jp/winter.php)
+</div>
+
+<div class="paper" markdown="1">**確率的ブロックモデル上での局所多数決モデルの相転移現象**<br>
+  *理論計算機科学セミナー*<br>
+  九州大学 · January 2020<br>
+  [Event](http://tcs.inf.kyushu-u.ac.jp/~kijima/tcsseminar.html)
+</div>
+</div>
+
+## 2019
+
+<div class="papers-list">
+
+<div class="paper" markdown="1">**密なランダム正則グラフの直径**<br>
+  *情報科学技術フォーラム 2019 (FIT19)*<br>
+  岡山大学 · September 2019 · Invited talk<br>
+  [Event](https://www.ipsj.or.jp/event/fit/fit2019/)
+</div>
+
+<div class="paper" markdown="1">**Phase Transitions of Best-of-Two and Best-of-Three on Stochastic Block Models**<br>
+  *Theory Seminar@Tokyo*<br>
+  NII · June 2019<br>
+  [Event](https://sites.google.com/view/tcs-tokyo/home)
+</div>
+
+<div class="paper" markdown="1">**最適化とその応用: 未来を担う若手研究者の集い**<br>
+  筑波大学 · May 2019 · 優秀発表賞<br>
+  [Event](https://www.ism.ac.jp/~mirai/opta/tsukuba19.html)
+</div>
+
+<div class="paper" markdown="1">**The Concentration of the Average Distance of Dense Erdős-Rényi Graphs**<br>
+  *Hungarian-Japanese Symposium on Discrete Mathematics and Its Applications*<br>
+  東京大学 · May 2019<br>
+  [Event](https://www.opt.mist.i.u-tokyo.ac.jp/hj2019/)
+</div>
+
+<div class="paper" markdown="1">**The Diameter of Dense Random Regular Graphs**<br>
+  *コンピュテーション研究会*<br>
+  東京大学 · March 2019 · Invited talk<br>
+  [Event](https://www.ieice.org/ken/program/?tgid=COMP&year=16)
+</div>
+</div>
+
+## 2018
+
+<div class="papers-list">
+
+<div class="paper" markdown="1">**Fixed Parameter Subquadratic Algorithms for Graph Distance Measures**<br>
+  *最適化とその応用: 未来を担う若手研究者の集い*<br>
+  筑波大学 · May 2018<br>
+  [Event](https://www.ism.ac.jp/~mirai/opta/tsukuba18.html)
+</div>
+
+<div class="paper" markdown="1">**ランダム正則グラフの直径と平均距離**<br>
+  *手形 L4 研究集会*<br>
+  秋田大学 · March 2018<br>
+  [Event](http://www.math.akita-u.ac.jp/~ryoma/workshop/tegata_l4_2018/)
+</div>
+
+<div class="paper" markdown="1">**Symposium on Discrete Algorithms (SODA)**<br>
+  New Orleans, USA · January 2018<br>
+  [Event](https://archive.siam.org/meetings/da18/)
+</div>
+</div>
+
+## 2016
+
+<div class="papers-list">
+
+<div class="paper" markdown="1">**直径3のグラフにおける平均最短経路長の近似**<br>
+  *情報科学技術フォーラム 2016 (FIT16)*<br>
+  富山大学 · September 2016<br>
+  [Event](https://www.ipsj.or.jp/event/fit/fit2016/)
+</div>
+
+<div class="paper" markdown="1">**小直径グラフの平均最短経路長について**<br>
+  *日本オペレーションズ・リサーチ学会研究部会「最適化の基盤とフロンティア」―未来を担う若手研究者の集い 2016*<br>
+  筑波大学 · May 2016 · 優秀発表賞<br>
+  [Event](http://dopal.cs.uec.ac.jp/okamotoy/woo/tsukuba16.html)
+</div>
+</div>
+
+## 2015
+
+<div class="papers-list">
+
+<div class="paper" markdown="1">**ASPL-approximation for graph of diameter 3**<br>
+  *Graph Golf Workshop at CANDAR 2015*<br>
+  札幌 · December 10, 2015 · Invited talk<br>
+  [Event](https://research.nii.ac.jp/graphgolf/papers.html) | [Slides](https://research.nii.ac.jp/graphgolf/2015/candar15/graphgolf2015-shimizu.pdf)
+</div>
+
+<div class="paper" markdown="1">**冬のLAシンポジウム**<br>
+  京都大学 · February 2015
+</div>
+</div>
