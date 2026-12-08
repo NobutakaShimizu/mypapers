@@ -13,13 +13,13 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**Expander Graphs and Reliable Computation**<br>
   *Topology and Computers 2026 (TC2026)*<br>
-  Institute of Science Tokyo, Ookayama · December 5, 2026 · Invited talk<br>
+  **Invited talk** · Institute of Science Tokyo, Ookayama · December 5, 2026<br>
   [Event](https://sites.google.com/view/topolcomp2026/program) | [Slides](https://nobutakashimizu.github.io/TC2026/)
 </div>
 
 <div class="paper" markdown="1">**行列積アルゴリズムの誤り訂正**<br>
   *最適化，計算機科学，代数幾何 2026*<br>
-  電気通信大学 · September 2026 · Invited talk<br>
+  **Invited talk** · 電気通信大学 · September 2026<br>
   [Event](https://sites.google.com/view/oca2026/) | [Slides (in Japanese)](https://nobutakashimizu.github.io/dentsu_2026/)
 </div>
 
@@ -70,7 +70,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**マトロイドのエクスパンダー性**<br>
   *北海道大学マトロイドセミナー*<br>
-  北海道大学 · March 2025 · Invited talk<br>
+  **Invited talk** · 北海道大学 · March 2025<br>
   [Event](https://sites.google.com/view/matroid-seminar/) | [Slides (in Japanese)](https://nobutakashimizu.github.io/matroid_seminar/1)
 </div>
 
@@ -86,12 +86,12 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**埋め込みクリーク予想とその等価性**<br>
   *情報・計算・暗号の融合による新しい数理基盤の創出*<br>
-  博多 · September 2024 · Invited talk<br>
+  **Invited talk** · 博多 · September 2024<br>
   [Event](https://joint.imi.kyushu-u.ac.jp/post-14912/)
 </div>
 
 <div class="paper" markdown="1">**Complexity Network**<br>
-  Online · June 2024 · Invited talk<br>
+  **Invited talk** · Online · June 2024<br>
   [Event](https://sites.google.com/view/complexitynetwork/home)
 </div>
 
@@ -101,7 +101,7 @@ Conference presentations, invited talks, and seminars.
 </div>
 
 <div class="paper" markdown="1">**Conceptual Challenges in AI: from ML to Average-Case Computation and Cryptography**<br>
-  Milan, Italy · May 2024 · Invited talk<br>
+  **Invited talk** · Milan, Italy · May 2024<br>
   [Event](https://rosenalon.github.io/cifra/workshop/)
 </div>
 
@@ -129,7 +129,7 @@ Conference presentations, invited talks, and seminars.
 </div>
 
 <div class="paper" markdown="1">**Online Complexity Seminar**<br>
-  Online · June 2023 · Invited talk<br>
+  **Invited talk** · Online · June 2023<br>
   [Event](https://www.dcs.warwick.ac.uk/~igorcarb/complexity-meetings.html)
 </div>
 
@@ -140,7 +140,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**左右ケイリー複体に基づく局所検査符号**<br>
   *第19回組合せ論若手研究集会*<br>
-  東京 · February 2023 · Invited talk<br>
+  **Invited talk** · 東京 · February 2023<br>
   [Event](http://www.comb.math.keio.ac.jp/wakate23/) | [Slides (in Japanese)](https://drive.google.com/file/d/1hvGdr5t408bSqmf7KnspNJVAqq6wR8Yj/view?usp=sharing)
 </div>
 
@@ -161,7 +161,7 @@ Conference presentations, invited talks, and seminars.
 </div>
 
 <div class="paper" markdown="1">**エクスパンダーグラフの新しい構成手法の確立とその応用**<br>
-  九州大学・オンライン（ハイブリッド） · August 2022 · Invited talk<br>
+  **Invited talk** · 九州大学・オンライン（ハイブリッド） · August 2022<br>
   [Event](https://joint.imi.kyushu-u.ac.jp/post-4988/)
 </div>
 </div>
@@ -182,7 +182,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**エキスパンダーグラフ上の合意モデル**<br>
   *最適化とその応用 (OPTA) 第12回研究部会*<br>
-  オンライン · August 2020 · Invited talk<br>
+  **Invited talk** · オンライン · August 2020<br>
   [Event](https://www.ism.ac.jp/~mirai/opta/seminar12.html)
 </div>
 
@@ -211,7 +211,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**密なランダム正則グラフの直径**<br>
   *情報科学技術フォーラム 2019 (FIT19)*<br>
-  岡山大学 · September 2019 · Invited talk<br>
+  **Invited talk** · 岡山大学 · September 2019<br>
   [Event](https://www.ipsj.or.jp/event/fit/fit2019/)
 </div>
 
@@ -234,7 +234,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**The Diameter of Dense Random Regular Graphs**<br>
   *コンピュテーション研究会*<br>
-  東京大学 · March 2019 · Invited talk<br>
+  **Invited talk** · 東京大学 · March 2019<br>
   [Event](https://www.ieice.org/ken/program/?tgid=COMP&year=16)
 </div>
 </div>
@@ -284,7 +284,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**ASPL-approximation for graph of diameter 3**<br>
   *Graph Golf Workshop at CANDAR 2015*<br>
-  札幌 · December 10, 2015 · Invited talk<br>
+  **Invited talk** · 札幌 · December 10, 2015<br>
   [Event](https://research.nii.ac.jp/graphgolf/papers.html) | [Slides](https://research.nii.ac.jp/graphgolf/2015/candar15/graphgolf2015-shimizu.pdf)
 </div>
 
