@@ -141,7 +141,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**マルチンゲール集中不等式に基づく合意モデルの解析**<br>
   *冬のLAシンポジウム*<br>
-  京都 · February 2024 · LA/EATCS-Japan発表論文賞<br>
+  京都 · February 2024 · **LA/EATCS-Japan発表論文賞**<br>
   [Event](https://la-symposium.github.io/2023/winter.html)
 </div>
 </div>
@@ -181,7 +181,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**困難性の自己増幅**<br>
   *冬のLAシンポジウム*<br>
-  京都 · January 2023 · LA/EATCS-Japan発表論文賞<br>
+  京都 · January 2023 · **LA/EATCS-Japan発表論文賞**<br>
   [Event](https://la-symposium2022.github.io/winter.html)
 </div>
 </div>
@@ -260,7 +260,7 @@ Conference presentations, invited talks, and seminars.
 </div>
 
 <div class="paper" markdown="1">**最適化とその応用: 未来を担う若手研究者の集い**<br>
-  筑波大学 · May 2019 · 優秀発表賞<br>
+  筑波大学 · May 2019 · **優秀発表賞**<br>
   [Event](https://www.ism.ac.jp/~mirai/opta/tsukuba19.html)
 </div>
 
@@ -311,7 +311,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**小直径グラフの平均最短経路長について**<br>
   *日本オペレーションズ・リサーチ学会研究部会「最適化の基盤とフロンティア」―未来を担う若手研究者の集い 2016*<br>
-  筑波大学 · May 2016 · 優秀発表賞<br>
+  筑波大学 · May 2016 · **優秀発表賞**<br>
   [Event](http://dopal.cs.uec.ac.jp/okamotoy/woo/tsukuba16.html)
 </div>
 </div>
