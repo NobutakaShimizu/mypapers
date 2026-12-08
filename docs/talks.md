@@ -7,6 +7,23 @@ nav_order: 6
 
 Conference presentations, invited talks, and seminars.
 
+## Upcoming
+
+<div class="papers-list">
+
+<div class="paper" markdown="1">**Improved Quantum Random Self-Reduction for Linear Problems**<br>
+  *Symposium on Discrete Algorithms (SODA 2027)*<br>
+  Philadelphia, USA · January 25, 2027<br>
+  [Event](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=92371)
+</div>
+
+<div class="paper" markdown="1">**14th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications (JH 2027)**<br>
+  **Invited plenary talk** · Budapest, Hungary · June 1–4, 2027<br>
+  [Event](https://cs.bme.hu/~jh2027/)
+</div>
+
+</div>
+
 ## 2026
 
 <div class="papers-list">
@@ -31,7 +48,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**非ブール関数に対する困難性の増幅**<br>
   *情報科学技術フォーラム (FIT)*<br>
-  北九州 · September 2026<br>
+  **Invited talk** · 北九州 · September 2026<br>
   [Event](https://www.gakkai-web.net/fit/program_web/data/html/event/TCS2-3.html)
 </div>
 
@@ -57,6 +74,12 @@ Conference presentations, invited talks, and seminars.
   *Symposium on Theory of Computing (STOC)*<br>
   Salt Lake City, USA · June 2026<br>
   [Slides](https://nobutakashimizu.github.io/STOC26_Fp/1)
+</div>
+
+<div class="paper" markdown="1">**埋め込みクリーク問題に見る計算限界と統計限界のギャップ**<br>
+  *情報・統計・物理・計算ワークショップ (ISPC 2026)*<br>
+  東京大学（駒場） · February 12, 2026<br>
+  [Event](https://sites.google.com/view/mimaizumi/event/ispcworkshop2026) | [Slides (in Japanese)](https://nobutakashimizu.github.io/ISPC26/)
 </div>
 </div>
 
@@ -128,7 +151,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**理論計算機科学における高次元エクスパンダーとその応用**<br>
   *エクスパンダーグラフの新しい構成手法の確立とその応用2*<br>
-  九州大学 · September 2023<br>
+  **Invited talk** · 九州大学 · September 2023<br>
   [Event](https://joint.imi.kyushu-u.ac.jp/post-9243/)
 </div>
 
@@ -222,6 +245,12 @@ Conference presentations, invited talks, and seminars.
 ## 2019
 
 <div class="papers-list">
+
+<div class="paper" markdown="1">**Phase Transitions of Best-of-Two and Best-of-Three on Stochastic Block Models**<br>
+  *International Symposium on Distributed Computing (DISC)*<br>
+  Budapest, Hungary · October 2019<br>
+  [Event](https://www.disc-conference.org/wp/mirrors/disc2019/program/index.html) | [Slides](https://speakerdeck.com/nobushimi/phase-transitions-of-best-of-two-and-best-of-three-on-stochastic-block-models)
+</div>
 
 <div class="paper" markdown="1">**密なランダム正則グラフの直径**<br>
   *情報科学技術フォーラム 2019 (FIT19)*<br>
