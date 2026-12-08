@@ -73,7 +73,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**埋め込みクリーク問題に見る計算限界と統計限界のギャップ**<br>
   *情報・統計・物理・計算ワークショップ (ISPC 2026)*<br>
-  東京大学（駒場） · February 12, 2026<br>
+  **Invited talk** · 東京大学（駒場） · February 12, 2026<br>
   [Event](https://sites.google.com/view/mimaizumi/event/ispcworkshop2026) | [Slides (in Japanese)](https://nobutakashimizu.github.io/ISPC26/)
 </div>
 </div>
@@ -238,7 +238,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**確率的ブロックモデル上での局所多数決モデルの相転移現象**<br>
   *理論計算機科学セミナー*<br>
-  九州大学 · January 2020<br>
+  **Invited talk** · 九州大学 · January 2020<br>
   [Event](http://tcs.inf.kyushu-u.ac.jp/~kijima/tcsseminar.html)
 </div>
 </div>
@@ -255,7 +255,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**Phase Transitions of Best-of-Two and Best-of-Three on Stochastic Block Models**<br>
   *Theory Seminar@Tokyo*<br>
-  NII · June 2019<br>
+  **Invited talk** · NII · June 2019<br>
   [Event](https://sites.google.com/view/tcs-tokyo/home)
 </div>
 
@@ -289,7 +289,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**ランダム正則グラフの直径と平均距離**<br>
   *手形 L4 研究集会*<br>
-  秋田大学 · March 2018<br>
+  **Invited talk** · 秋田大学 · March 2018<br>
   [Event](http://www.math.akita-u.ac.jp/~ryoma/workshop/tegata_l4_2018/)
 </div>
 
