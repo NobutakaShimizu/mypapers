@@ -17,11 +17,6 @@ Conference presentations, invited talks, and seminars.
   [Event](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=92371)
 </div>
 
-<div class="paper" markdown="1">**14th Japanese-Hungarian Symposium on Discrete Mathematics and Its Applications (JH 2027)**<br>
-  **Invited plenary talk** · Budapest, Hungary · June 1–4, 2027<br>
-  [Event](https://cs.bme.hu/~jh2027/)
-</div>
-
 </div>
 
 ## 2026
