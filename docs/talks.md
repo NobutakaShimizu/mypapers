@@ -123,9 +123,10 @@ Conference presentations, invited talks, and seminars.
   [Event](https://joint.imi.kyushu-u.ac.jp/post-14912/)
 </div>
 
-<div class="paper" markdown="1">**Complexity Network**<br>
-  **Invited talk** · Online · June 2024<br>
-  [Event](https://sites.google.com/view/complexitynetwork/home)
+<div class="paper" markdown="1">**Planted Clique Conjectures Are Equivalent**<br>
+  *Complexity Network*<br>
+  **Invited talk** · Online · June 14, 2024<br>
+  [Event](https://sites.google.com/view/complexitynetwork/past-meetings)
 </div>
 
 <div class="paper" markdown="1">**Planted Clique Conjectures Are Equivalent**<br>
@@ -134,7 +135,8 @@ Conference presentations, invited talks, and seminars.
   [Event](https://acm-stoc.org/stoc2024/) | [Slides](https://speakerdeck.com/nobushimi/planted-clique-conjectures-are-equivalent)
 </div>
 
-<div class="paper" markdown="1">**Conceptual Challenges in AI: from ML to Average-Case Computation and Cryptography**<br>
+<div class="paper" markdown="1">**Hardness Amplification for Planted Clique Problem**<br>
+  *Conceptual Challenges in AI: from ML to Average-Case Computation and Cryptography*<br>
   **Invited talk** · Milan, Italy · May 2024<br>
   [Event](https://rosenalon.github.io/cifra/workshop/)
 </div>
@@ -162,15 +164,22 @@ Conference presentations, invited talks, and seminars.
   [Event](https://la-symposium.github.io/2023/summer.html)
 </div>
 
-<div class="paper" markdown="1">**Online Complexity Seminar**<br>
-  **Invited talk** · Online · June 2023<br>
-  [Event](https://www.dcs.warwick.ac.uk/~igorcarb/complexity-meetings.html)
+<div class="paper" markdown="1">**Hardness Self-Amplification: Simplified, Optimized, and Unified**<br>
+  *Online Complexity Seminar*<br>
+  **Invited talk** · Online · June 29, 2023<br>
+  [Event](https://www.dcs.warwick.ac.uk/~igorcarb/complexity-meetings.html) | [Slides](https://www.dcs.warwick.ac.uk/~igorcarb/complexity-meetings-files/Shimizu-Talk.pdf)
 </div>
 
 <div class="paper" markdown="1">**Hardness Self-Amplification: Simplified, Optimized, and Unified**<br>
   *Symposium on Theory of Computing (STOC)*<br>
   Orlando, USA · June 2023<br>
   [Event](http://acm-stoc.org/stoc2023/) | [Slides](https://speakerdeck.com/nobushimi/hardness-self-amplification-simplified-optimized-and-unified)
+</div>
+
+<div class="paper" markdown="1">**Hardness Self-Amplification: Simplified, Optimized, and Unified**<br>
+  *AFSA・数理CS合同セミナー*<br>
+  **Invited talk** · 東京大学（本郷） · April 21, 2023<br>
+  [Event](https://kklab.nii.ac.jp/seminars/2023/04/post.html)
 </div>
 
 <div class="paper" markdown="1">**左右ケイリー複体に基づく局所検査符号**<br>
@@ -196,8 +205,9 @@ Conference presentations, invited talks, and seminars.
   [Event](https://focs2022.eecs.berkeley.edu/) | [Slides](https://speakerdeck.com/nobushimi/hardness-self-amplification-from-feasible-hard-core-sets)
 </div>
 
-<div class="paper" markdown="1">**エクスパンダーグラフの新しい構成手法の確立とその応用**<br>
-  **Invited talk** · 九州大学・オンライン（ハイブリッド） · August 2022<br>
+<div class="paper" markdown="1">**エクスパンダーグラフと脱乱択化**<br>
+  *エクスパンダーグラフの新しい構成手法の確立とその応用*<br>
+  **Invited talk** · 九州大学・オンライン（ハイブリッド） · August 22, 2022<br>
   [Event](https://joint.imi.kyushu-u.ac.jp/post-4988/)
 </div>
 </div>
