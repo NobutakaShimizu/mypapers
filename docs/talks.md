@@ -82,6 +82,12 @@ Conference presentations, invited talks, and seminars.
 
 <div class="papers-list">
 
+<div class="paper" markdown="1">**行列積アルゴリズムに対する誤り訂正**<br>
+  *離散数学とその応用研究集会 (JCCA-DMIA 2025)・ミニシンポジウム「組合せ最適化」*<br>
+  **Invited minisymposium talk** · 広島YMCA · August 20, 2025<br>
+  [Event](https://sites.google.com/view/jcca-dmia-2025/)
+</div>
+
 <div class="paper" markdown="1">**An Optimal Error-Correcting Reduction for Matrix Multiplication**<br>
   *International Colloquium on Automata, Languages, and Programming (ICALP)*<br>
   Aarhus, Denmark · July 2025<br>
