@@ -17,6 +17,12 @@ Conference presentations, invited talks, and seminars.
   [Event](https://sites.google.com/view/topolcomp2026/program) | [Slides](https://nobutakashimizu.github.io/TC2026/)
 </div>
 
+<div class="paper" markdown="1">**Error-Correction of Matrix Multiplication Algorithms over Integers**<br>
+  *Symposium on Foundations of Computer Science (FOCS)*<br>
+  New York City, USA · November 2026<br>
+  [Event](https://focs.computer.org/2026/main-program/) | [Slides](https://nobutakashimizu.github.io/FOCS26/)
+</div>
+
 <div class="paper" markdown="1">**行列積アルゴリズムの誤り訂正**<br>
   *最適化，計算機科学，代数幾何 2026*<br>
   **Invited talk** · 電気通信大学 · September 2026<br>
@@ -35,8 +41,10 @@ Conference presentations, invited talks, and seminars.
   [Event](https://la-symposium.github.io/2026/summer.html) | [Slides (in Japanese)](https://nobutakashimizu.github.io/LA26s/1?time=20)
 </div>
 
-<div class="paper" markdown="1">**Symposium on Principles of Distributed Computing (PODC)**<br>
-  Egham, England · July 2026
+<div class="paper" markdown="1">**Undecided State Dynamics with Many Opinions**<br>
+  *Symposium on Principles of Distributed Computing (PODC)*<br>
+  Egham, England · July 2026<br>
+  [Slides](https://nobutakashimizu.github.io/PODC26_USD/1)
 </div>
 
 <div class="paper" markdown="1">**Optimal Random Self-Reductions for All Linear Problems**<br>
@@ -74,9 +82,10 @@ Conference presentations, invited talks, and seminars.
   [Event](https://sites.google.com/view/matroid-seminar/) | [Slides (in Japanese)](https://nobutakashimizu.github.io/matroid_seminar/1)
 </div>
 
-<div class="paper" markdown="1">**Symposium on Discrete Algorithms (SODA)**<br>
+<div class="paper" markdown="1">**Asynchronous 3-Majority Dynamics with Many Opinions**<br>
+  *Symposium on Discrete Algorithms (SODA)*<br>
   New Orleans, USA · January 2025<br>
-  [Event](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=82976)
+  [Event](https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=82976) | [Slides](https://nobutakashimizu.github.io/SODA25_slide/)
 </div>
 </div>
 
@@ -95,9 +104,10 @@ Conference presentations, invited talks, and seminars.
   [Event](https://sites.google.com/view/complexitynetwork/home)
 </div>
 
-<div class="paper" markdown="1">**Symposium on Theory of Computing (STOC)**<br>
+<div class="paper" markdown="1">**Planted Clique Conjectures Are Equivalent**<br>
+  *Symposium on Theory of Computing (STOC)*<br>
   Vancouver, Canada · June 2024<br>
-  [Event](https://acm-stoc.org/stoc2024/)
+  [Event](https://acm-stoc.org/stoc2024/) | [Slides](https://speakerdeck.com/nobushimi/planted-clique-conjectures-are-equivalent)
 </div>
 
 <div class="paper" markdown="1">**Conceptual Challenges in AI: from ML to Average-Case Computation and Cryptography**<br>
@@ -133,9 +143,10 @@ Conference presentations, invited talks, and seminars.
   [Event](https://www.dcs.warwick.ac.uk/~igorcarb/complexity-meetings.html)
 </div>
 
-<div class="paper" markdown="1">**Symposium on Theory of Computing (STOC)**<br>
+<div class="paper" markdown="1">**Hardness Self-Amplification: Simplified, Optimized, and Unified**<br>
+  *Symposium on Theory of Computing (STOC)*<br>
   Orlando, USA · June 2023<br>
-  [Event](http://acm-stoc.org/stoc2023/)
+  [Event](http://acm-stoc.org/stoc2023/) | [Slides](https://speakerdeck.com/nobushimi/hardness-self-amplification-simplified-optimized-and-unified)
 </div>
 
 <div class="paper" markdown="1">**左右ケイリー複体に基づく局所検査符号**<br>
@@ -155,9 +166,10 @@ Conference presentations, invited talks, and seminars.
 
 <div class="papers-list">
 
-<div class="paper" markdown="1">**Symposium on Foundations of Computer Science (FOCS)**<br>
+<div class="paper" markdown="1">**Hardness Self-Amplification from Feasible Hard-Core Sets**<br>
+  *Symposium on Foundations of Computer Science (FOCS)*<br>
   Denver, USA · October 2022<br>
-  [Event](https://focs2022.eecs.berkeley.edu/)
+  [Event](https://focs2022.eecs.berkeley.edu/) | [Slides](https://speakerdeck.com/nobushimi/hardness-self-amplification-from-feasible-hard-core-sets)
 </div>
 
 <div class="paper" markdown="1">**エクスパンダーグラフの新しい構成手法の確立とその応用**<br>
@@ -172,7 +184,9 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**Symposium on Discrete Algorithms (SODA)**<br>
   Online · January 2021 · Two talks<br>
-  [Event](https://www.siam.org/conferences/cm/conference/soda21)
+  [Event](https://www.siam.org/conferences/cm/conference/soda21)<br>
+  [Slides: Counting Bicliques Under SETH](https://speakerdeck.com/nobushimi/nearly-optimal-average-case-complexity-of-counting-bicliques-under-seth)<br>
+  [Slides: How Many Vertices Does a Random Walk Miss?](https://speakerdeck.com/nobushimi/how-many-vertices-does-a-random-walk-miss-in-a-network-with-moderately-increasing-the-number-of-vertices)
 </div>
 </div>
 
@@ -189,7 +203,7 @@ Conference presentations, invited talks, and seminars.
 <div class="paper" markdown="1">**Quasi-majority Functional Voting on Expander Graphs**<br>
   *International Colloquium on Automata, Languages, and Programming (ICALP)*<br>
   Online · July 2020<br>
-  [Event](https://lics2020.saarland-informatics-campus.de/indexd81e.html?page_id=955)
+  [Event](https://lics2020.saarland-informatics-campus.de/indexd81e.html?page_id=955) | [Slides](https://speakerdeck.com/nobushimi/quasi-majority-functional-voting-on-expander-graphs)
 </div>
 
 <div class="paper" markdown="1">**SETHの下での完全二部グラフ数え上げの平均計算量**<br>
