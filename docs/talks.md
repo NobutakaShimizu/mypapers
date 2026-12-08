@@ -135,6 +135,12 @@ Conference presentations, invited talks, and seminars.
   [Event](https://acm-stoc.org/stoc2024/) | [Slides](https://speakerdeck.com/nobushimi/planted-clique-conjectures-are-equivalent)
 </div>
 
+<div class="paper" markdown="1">**数学と理論計算機科学の相互作用：擬似ランダムネス**<br>
+  *東北大学理学部数学科 談話会*<br>
+  **Invited talk** · 仙台 · May 27, 2024<br>
+  [Event](https://www.math.tohoku.ac.jp/research/2024/intensive/240527.pdf) | [Slides (in Japanese)](https://speakerdeck.com/nobushimi/li-lun-ji-suan-ji-ke-xue-niokeru-shu-xue-noying-yong-ni-si-randamunesu)
+</div>
+
 <div class="paper" markdown="1">**Hardness Amplification for Planted Clique Problem**<br>
   *Conceptual Challenges in AI: from ML to Average-Case Computation and Cryptography*<br>
   **Invited talk** · Milan, Italy · May 2024<br>
