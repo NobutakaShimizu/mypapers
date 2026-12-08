@@ -246,12 +246,6 @@ Conference presentations, invited talks, and seminars.
 
 <div class="papers-list">
 
-<div class="paper" markdown="1">**Phase Transitions of Best-of-Two and Best-of-Three on Stochastic Block Models**<br>
-  *International Symposium on Distributed Computing (DISC)*<br>
-  Budapest, Hungary · October 2019<br>
-  [Event](https://www.disc-conference.org/wp/mirrors/disc2019/program/index.html) | [Slides](https://speakerdeck.com/nobushimi/phase-transitions-of-best-of-two-and-best-of-three-on-stochastic-block-models)
-</div>
-
 <div class="paper" markdown="1">**密なランダム正則グラフの直径**<br>
   *情報科学技術フォーラム 2019 (FIT19)*<br>
   **Invited talk** · 岡山大学 · September 2019<br>
