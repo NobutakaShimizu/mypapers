@@ -213,7 +213,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**エクスパンダーグラフと脱乱択化**<br>
   *エクスパンダーグラフの新しい構成手法の確立とその応用*<br>
-  九州大学・オンライン（ハイブリッド） · August 22, 2022<br>
+  **Invited talk** · 九州大学・オンライン（ハイブリッド） · August 22, 2022<br>
   [Event](https://joint.imi.kyushu-u.ac.jp/post-4988/)
 </div>
 </div>
