@@ -84,7 +84,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**行列積アルゴリズムに対する誤り訂正**<br>
   *離散数学とその応用研究集会 (JCCA-DMIA 2025)・ミニシンポジウム「組合せ最適化」*<br>
-  **Invited minisymposium talk** · 広島YMCA · August 20, 2025<br>
+  広島YMCA · August 20, 2025<br>
   [Event](https://sites.google.com/view/jcca-dmia-2025/)
 </div>
 
@@ -137,7 +137,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**数学と理論計算機科学の相互作用：擬似ランダムネス**<br>
   *東北大学理学部数学科 談話会*<br>
-  **Invited talk** · 仙台 · May 27, 2024<br>
+  仙台 · May 27, 2024<br>
   [Event](https://www.math.tohoku.ac.jp/research/2024/intensive/240527.pdf) | [Slides (in Japanese)](https://speakerdeck.com/nobushimi/li-lun-ji-suan-ji-ke-xue-niokeru-shu-xue-noying-yong-ni-si-randamunesu)
 </div>
 
@@ -254,7 +254,7 @@ Conference presentations, invited talks, and seminars.
 
 <div class="paper" markdown="1">**確率的ブロックモデル上での局所多数決モデルの相転移現象**<br>
   *理論計算機科学セミナー*<br>
-  **Invited talk** · 九州大学 · January 2020<br>
+  九州大学 · January 2020<br>
   [Event](http://tcs.inf.kyushu-u.ac.jp/~kijima/tcsseminar.html)
 </div>
 </div>
