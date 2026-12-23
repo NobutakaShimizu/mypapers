@@ -7,6 +7,12 @@ nav_order: 3
 
 <div class="papers-list">
 
+<div class="paper" markdown="1">**Approximating Absolute Algebraic Connectivity in Nearly Linear Time**<br>
+  Yutaro Fuse, Nobutaka Shimizu<br>
+  *Symposium on Theoretical Aspects of Computer Science (**STACS 2027**)*<br>
+  <span class="paper-tag graphs">Graph Theory</span>
+</div>
+
 <div class="paper" markdown="1">**Improved Quantum Random Self-Reduction for Linear Problems**<br>
   Vahid R. Asadi, Shuichi Hirahara, Nobutaka Shimizu<br>
   *Symposium on Discrete Algorithms (**SODA 2027**)* (also accepted as a contributed talk at [QIP 2027](https://qipconference.org/2027/accepted-papers/#paper-589))<br>
